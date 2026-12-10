@@ -1,0 +1,16 @@
+# evaluation environment: torch==2.11.0, transformers==5.13.1, peft==0.19.1, vllm==0.25.1, jinja2==3.1.6
+transformers==5.13.1
+peft==0.19.1
+jinja2==3.1.6
+safetensors>=0.4
+accelerate
+numpy
+# data building
+datasets
+huggingface_hub
+openai              # client for local vLLM teachers and the OpenAI API (code/synth/llm.py)
+anthropic           # Claude API teacher (code/synth/claude_llm.py)
+mpmath              # BFCL's MathAPI
+scikit-learn        # only code/synth/neg_timing_model.py (the v6/v7 experiment)
+# report figures
+matplotlib

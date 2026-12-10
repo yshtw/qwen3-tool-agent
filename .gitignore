@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+data/
+datasets/
+runs/
+preds/
+logs/
+bench/
+gorilla/
